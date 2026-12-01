@@ -1,0 +1,12 @@
+fastapi
+uvicorn[standard]
+sqlalchemy
+python-multipart
+jinja2
+flask
+flask-cors
+pdfplumber
+pypdf
+numpy
+opencv-python-headless
+google-genai
